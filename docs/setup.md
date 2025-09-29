@@ -318,7 +318,31 @@ After successful setup:
    python scripts/sync_to_firebase.py --dry-run
    ```
 
-4. **Read Documentation**:
+4. **Setup Google Cloud SDK for Manual Sync**:
+
+⏺ Perfect! Your assets have been successfully synced to Firebase Storage. The sync uploaded 70 files totaling 1.4 MiB to
+  gs://ketocal-800b9.firebasestorage.app/assets.
+
+  For future syncs, you can use:
+  - Full sync (with deletions): gsutil -m rsync -r -d ./assets gs://ketocal-800b9.firebasestorage.app/assets
+  - Incremental sync (no deletions): gsutil -m rsync -r ./assets gs://ketocal-800b9.firebasestorage.app/assets
+  
+   ```bash
+   # Install Google Cloud SDK (macOS with Homebrew)
+   brew install google-cloud-sdk
+   
+   # Or install directly
+   curl https://sdk.cloud.google.com | bash
+   exec -l $SHELL
+   
+   # Authenticate with Google Cloud
+   gcloud auth login
+   
+   # Sync assets to Firebase Storage
+   gsutil -m rsync -r -d ./assets gs://your-bucket-name/assets
+   ```
+
+5. **Read Documentation**:
    - [Asset Structure Guide](asset_structure.md)
    - [Firebase Integration Guide](firebase_integration.md)
 
