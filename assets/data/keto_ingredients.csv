@@ -1,0 +1,43 @@
+key,english_name,hebrew_name,calories_per_100g,carbs_per_100g,protein_per_100g,fat_per_100g,small_portion_size,medium_portion_size,large_portion_size,image_key
+olive_oil,Olive Oil,שמן זית,884,0,0,100,1 tablespoon (15ml),2 tablespoons (30ml),1/4 cup (60ml),ingredients/olive_oil.webp
+avocado,Avocado,אבוקדו,160,8.5,2,14.7,1/4 avocado (50g),1/2 avocado (100g),1 whole avocado (200g),ingredients/avocado.webp
+eggs,Eggs,ביצים,155,1.1,13,11,1 small egg (50g),1 medium egg (60g),1 large egg (70g),ingredients/eggs.webp
+salmon,Salmon,סלמון,208,0,25,13,small fillet (100g),medium fillet (150g),large fillet (200g),ingredients/salmon.webp
+chicken_breast,Chicken Breast,חזה עוף,165,0,31,3.6,small breast (100g),medium breast (150g),large breast (200g),ingredients/chicken_breast.webp
+ground_beef,Ground Beef,בשר בקר טחון,254,0,26,20,small portion (100g),medium portion (150g),large portion (200g),ingredients/ground_beef.webp
+cheddar_cheese,Cheddar Cheese,גבינת צ'דר,403,1.3,25,33,1 cube (30g),1 thick slice (50g),2 thick slices (100g),ingredients/cheddar_cheese.webp
+mozzarella,Mozzarella,מוצרלה,300,2.2,22,22,1 finger slice (30g),1 thick slice (50g),2 thick slices (100g),ingredients/mozzarella.webp
+greek_yogurt,Greek Yogurt,יוגורט יווני,59,4,10,0.4,small container (100g),medium container (150g),large container (200g),ingredients/greek_yogurt.webp
+heavy_cream,Heavy Cream,שמנת מתוקה,345,2.8,2.1,37,1 tablespoon (15ml),1/4 cup (60ml),1/2 cup (120ml),ingredients/heavy_cream.webp
+butter,Butter,חמאה,717,0.1,0.9,81,1 tablespoon (15g),2 tablespoons (30g),1/4 cup (60g),ingredients/butter.webp
+coconut_oil,Coconut Oil,שמן קוקוס,862,0,0,99.1,1 tablespoon (15ml),2 tablespoons (30ml),1/4 cup (60ml),ingredients/coconut_oil.webp
+almonds,Almonds,שקדים,579,21.6,21.2,49.9,1 almond (1g),1 tablespoon (15g),1/4 cup (30g),ingredients/almonds.webp
+walnuts,Walnuts,אגוזי מלך,654,13.7,15.2,65.2,1 walnut half (2g),1 tablespoon (15g),1/4 cup (30g),ingredients/walnuts.webp
+macadamia_nuts,Macadamia Nuts,אגוזי מקדמיה,718,13.4,7.9,75.8,1 nut (2g),1 tablespoon (15g),1/4 cup (30g),ingredients/macadamia_nuts.webp
+pistachios,Pistachios,פיסטוקים,560,27.2,20.2,45.3,1 pistachio (1g),1 tablespoon (15g),1/4 cup (30g),ingredients/pistachios.webp
+sunflower_seeds,Sunflower Seeds,גרעיני חמניה,584,20,20.8,51.5,1 seed (0.1g),1 tablespoon (15g),1/4 cup (30g),ingredients/sunflower_seeds.webp
+pumpkin_seeds,Pumpkin Seeds,גרעיני דלעת,559,10.7,30.2,49,1 seed (0.2g),1 tablespoon (15g),1/4 cup (30g),ingredients/pumpkin_seeds.webp
+spinach,Spinach,תרד,23,3.6,2.9,0.4,small handful (30g),medium handful (50g),large handful (100g),ingredients/spinach.webp
+broccoli,Broccoli,ברוקולי,34,6.6,2.8,0.4,small floret (20g),medium head (150g),large head (300g),ingredients/broccoli.webp
+cauliflower,Cauliflower,כרובית,25,5,1.9,0.3,small floret (20g),medium head (200g),large head (400g),ingredients/cauliflower.webp
+zucchini,Zucchini,קישואים,17,3.1,1.2,0.3,small zucchini (100g),medium zucchini (200g),large zucchini (300g),ingredients/zucchini.webp
+bell_pepper,Bell Pepper,פלפל מתוק,31,6,1,0.3,small pepper (100g),medium pepper (150g),large pepper (200g),ingredients/bell_pepper.webp
+cucumber,Cucumber,מלפפון,16,3.6,0.7,0.1,small cucumber (100g),medium cucumber (200g),large cucumber (300g),ingredients/cucumber.webp
+tomato,Tomato,עגבניה,18,3.9,0.9,0.2,small tomato (80g),medium tomato (120g),large tomato (200g),ingredients/tomato.webp
+lettuce,Lettuce,חסה,15,2.9,1.4,0.2,small leaf (10g),medium head (150g),large head (300g),ingredients/lettuce.webp
+asparagus,Asparagus,אספרגוס,20,3.9,2.2,0.1,3 spears (30g),6 spears (60g),10 spears (100g),ingredients/asparagus.webp
+brussels_sprouts,Brussels Sprouts,כרוב ניצנים,43,8.9,3.4,0.3,3 sprouts (30g),6 sprouts (60g),10 sprouts (100g),ingredients/brussels_sprouts.webp
+mushrooms,Mushrooms,פטריות,22,3.3,3.1,0.3,small mushroom (15g),medium mushroom (30g),large mushroom (50g),ingredients/mushrooms.webp
+onion,Onion,בצל,40,9.3,1.1,0.1,small onion (70g),medium onion (110g),large onion (150g),ingredients/onion.webp
+garlic,Garlic,שום,149,33.1,6.4,0.5,1 clove (3g),2 cloves (6g),3 cloves (9g),ingredients/garlic.webp
+tuna,Tuna,טונה,132,0,30,0.8,small can (85g),medium can (142g),large can (200g),ingredients/tuna.webp
+sardines,Sardines,סרדינים,208,0,25,11,small can (100g),medium can (150g),large can (200g),ingredients/sardines.webp
+cod,Cod,קוד,82,0,18,0.7,small fillet (100g),medium fillet (150g),large fillet (200g),ingredients/cod.webp
+shrimp,Shrimp,שרימפס,99,0.9,24,0.3,small shrimp (10g),medium shrimp (20g),large shrimp (30g),ingredients/shrimp.webp
+bacon,Bacon,בייקון,541,1.4,37,42,1 strip (8g),2 strips (16g),3 strips (24g),ingredients/bacon.webp
+pork_chop,Pork Chop,צלעת חזיר,231,0,26,14,small chop (100g),medium chop (150g),large chop (200g),ingredients/pork_chop.webp
+turkey_breast,Turkey Breast,חזה הודו,135,0,30,1,small slice (50g),medium slice (100g),large slice (150g),ingredients/turkey_breast.webp
+lamb,Lamb,כבש,294,0,25,21,small portion (100g),medium portion (150g),large portion (200g),ingredients/lamb.webp
+duck,Duck,ברווז,337,0,19,28,small portion (100g),medium portion (150g),large portion (200g),ingredients/duck.webp
+coconut_flour,Coconut Flour,קמח קוקוס,354,21,19,16,1 tablespoon (8g),1/4 cup (30g),1/2 cup (60g),ingredients/coconut_flour.webp
+almond_flour,Almond Flour,קמח שקדים,571,10,21,50,1 tablespoon (8g),1/4 cup (30g),1/2 cup (60g),ingredients/almond_flour.webp
